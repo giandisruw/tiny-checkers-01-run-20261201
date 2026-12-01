@@ -102,7 +102,7 @@ def N(b,w,k,sd,qu,pl,dp,al,be,pd):
  return bs
 def RT(b,w,k,sd,qu,pl):
  global LM
- n=(b|w).bit_count();LM=8000 if n>14 else 13000 if n>8 else 22000
+ n=(b|w).bit_count();LM=8000 if n>14 else 13000 if n>8 else 26000
  TT.clear();ND[0]=0
  mv,cp=G(b,w,k,sd)
  od=list(mv);bt=mv[0];d=1
@@ -137,4 +137,3 @@ while True:
   n=g["game"];h=P("/move",{"game":n,"move":CH(g)})
   if h is None:h=P("/move",{"game":n,"move":g["legal_moves"][0]})
   g=h
-
